@@ -1,0 +1,9 @@
+*.vcd
+*.jou
+*.log
+.Xil/
+*.sim/
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
